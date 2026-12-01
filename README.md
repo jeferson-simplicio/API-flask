@@ -1,6 +1,6 @@
 # API de Cadastro e Consulta de Chamados
 
-**Estudante:** Jeferson [SEU SOBRENOME AQUI]  
+**Estudante:** Francisco Jeferson Simplicio de Sousa 
 **Curso/Disciplina:** Desenvolvimento Web / API Flask  
 
 ## Instruções de Execução
